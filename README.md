@@ -99,11 +99,12 @@ I enjoy building applications, exploring backend technologies, automating tasks,
 <tr>
 <td width="50%" valign="top">
 
-🩺 Kidney Disease Prediction
+🤖 Kidney Disease Prediction
 
 A machine learning project focused on kidney disease prediction.
+
 <a href="https://github.com/Phewhecks/Kidney-Disease-Prediction">
-  <img src="https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github" alt="View Project">
+<img src="https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github" alt="View Project">
 </a>
 
 </td>
@@ -113,7 +114,9 @@ A machine learning project focused on kidney disease prediction.
 
 An AI-powered chatbot project built with Python.
 
-![View Project](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+<a href="https://github.com/Phewhecks/Emotion-AiCbot">
+<img src="https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github" alt="View Project">
+</a>
 
 </td>
 </tr>
@@ -124,7 +127,9 @@ An AI-powered chatbot project built with Python.
 
 A JavaScript-based chat application.
 
-![View Project](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+<a href="https://github.com/Phewhecks/chat-app">
+<img src="https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github" alt="View Project">
+</a>
 
 </td>
 <td width="50%" valign="top">
@@ -133,7 +138,9 @@ A JavaScript-based chat application.
 
 A Java-based employee payroll management project.
 
-![View Project](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+<a href="https://github.com/Phewhecks/payroll">
+<img src="https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github" alt="View Project">
+</a>
 
 </td>
 </tr>
@@ -144,12 +151,13 @@ A Java-based employee payroll management project.
 
 An HTML-based web project.
 
-![View Project](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+<a href="https://github.com/Phewhecks/custom-domain">
+<img src="https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github" alt="View Project">
+</a>
 
 </td>
 </tr>
 </table>
-
 
 ## 🎯 Currently Focused On
 
