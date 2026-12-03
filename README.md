@@ -102,8 +102,9 @@ I enjoy building applications, exploring backend technologies, automating tasks,
 🩺 Kidney Disease Prediction
 
 A machine learning project focused on kidney disease prediction.
-
-![View Project](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+<a href="https://github.com/Phewhecks/Kidney-Disease-Prediction">
+  <img src="https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github" alt="View Project">
+</a>
 
 </td>
 <td width="50%" valign="top">
