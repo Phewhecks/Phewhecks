@@ -93,26 +93,57 @@ I enjoy building applications, exploring backend technologies, automating tasks,
 
 ---
 
-## 🚀 Featured Projects
+🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 Kidney Disease Prediction
+🤖 Emotion-AiCbot
 
-Python and Flask-based machine learning application for kidney disease prediction.
+An AI-powered chatbot project exploring emotion-aware interactions, built with Python.
 
-[![View Repository](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)](https://github.com/Phewhecks/kidney-disease-prediction)
+![View Repository](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
 
 </td>
 <td width="50%" valign="top">
 
-### 🔐 Cybersecurity Home Labs
+🩺 Kidney Disease Prediction
 
-Hands-on exploration of Linux, network reconnaissance, Nmap scanning, OSINT and security assessment.
+A machine learning-based application for predicting kidney disease, developed using Python.
 
-**More lab write-ups coming soon.**
+![View Repository](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+💬 Chat App
+
+A JavaScript-based chat application exploring real-time communication and interactive messaging.
+
+![View Repository](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+
+</td>
+<td width="50%" valign="top">
+
+💼 Payroll Management
+
+A Java-based payroll project focused on employee and salary management.
+
+![View Repository](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+🌐 Custom Domain
+
+An HTML-based web project demonstrating website development and custom-domain integration.
+
+![View Repository](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
 
 </td>
 </tr>
