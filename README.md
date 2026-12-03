@@ -15,7 +15,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sthaprabin/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-C0C0C0?style=for-the-badge&logo=googlechrome&logoColor=black)](https://prabin222.com.np/)
 
-📍 Kathmandu, Nepal
+
 
 </div>
 
@@ -101,18 +101,18 @@ I enjoy building applications, exploring backend technologies, automating tasks,
 
 🤖 Emotion-AiCbot
 
-An AI-powered chatbot project exploring emotion-aware interactions, built with Python.
+An AI-powered chatbot project built with Python.
 
-![View Repository](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+![View Project](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
 
 </td>
 <td width="50%" valign="top">
 
 🩺 Kidney Disease Prediction
 
-A machine learning-based application for predicting kidney disease, developed using Python.
+A machine learning project focused on kidney disease prediction.
 
-![View Repository](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+![View Project](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
 
 </td>
 </tr>
@@ -121,18 +121,18 @@ A machine learning-based application for predicting kidney disease, developed us
 
 💬 Chat App
 
-A JavaScript-based chat application exploring real-time communication and interactive messaging.
+A JavaScript-based chat application.
 
-![View Repository](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+![View Project](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
 
 </td>
 <td width="50%" valign="top">
 
 💼 Payroll Management
 
-A Java-based payroll project focused on employee and salary management.
+A Java-based employee payroll management project.
 
-![View Repository](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+![View Project](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
 
 </td>
 </tr>
@@ -141,15 +141,13 @@ A Java-based payroll project focused on employee and salary management.
 
 🌐 Custom Domain
 
-An HTML-based web project demonstrating website development and custom-domain integration.
+An HTML-based web project.
 
-![View Repository](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
+![View Project](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
 
 </td>
 </tr>
 </table>
-
----
 
 
 ## 🎯 Currently Focused On
