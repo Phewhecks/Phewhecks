@@ -1,28 +1,51 @@
-# Hi, I'm Prabin 👋
+# Hey, I'm Prabin Shrestha 👋
 
-🎓 I’m an IT student focused on backend development, scripting, and cybersecurity.  
-💻 I build web apps with Python and Flask, do frontend work with HTML/CSS/JS, and write scripts in Bash and C/C++ for various tasks.
+### Software Developer | Cybersecurity Enthusiast
 
-## 🚀 Skills
+**Build. Secure. Innovate.**
 
-- Programming Languages: Python, C, C++, Java, PHP, Bash, JavaScript (ES6+)
-- Web Development:
-  - Frontend: React, HTML5, CSS3, JavaScript
-  - Backend: Node.js, Flask, Express.js
-- Databases: MySQL, SQLite, MongoDB (basic knowledge)
-- Operating Systems & Security: Linux basics, ethical hacking fundamentals (TryHackMe, OWASP)
+I'm an IT student from Nepal interested in building software, exploring systems, and understanding cybersecurity.
 
-## 📌 Pinned Projects
+- 💻 Interested in software and backend development
+- 🔐 Exploring cybersecurity, ethical hacking and network security
+- 🐧 Working with Linux and virtual lab environments
+- 🛠️ Learning through practical projects and hands-on experimentation
 
-- Flask web app for kidney disease prediction
-- Static portfolio website (HTML/CSS)
-- Bash scripts and CLI tools
-- Small C/C++ utilities
+---
 
-## 💼 Looking For
+## 💻 Development
 
-✅ Remote internships  
-✅ Junior developer roles (Python, Backend, Full-Stack, or Scripting)  
-✅ Cybersecurity research assistant opportunities
+**Languages:** Python · JavaScript · Java · C · C++ · PHP
 
-📫 [LinkedIn](https://www.linkedin.com/in/sthaprabin/) – Let’s connect!
+**Frameworks:** Flask · Django · React · Node.js · Express.js
+
+**Databases:** MySQL · MariaDB · SQLite · MongoDB · PostgreSQL
+
+## 🔐 Cybersecurity
+
+- Linux fundamentals and command-line tools
+- Networking: TCP/IP, DNS, HTTP/HTTPS
+- Network reconnaissance and enumeration
+- Nmap and TheHarvester
+- Vulnerability assessment fundamentals
+- Ethical hacking and SOC fundamentals
+
+## 🚀 Featured Projects
+
+- [Kidney Disease Prediction](https://github.com/Phewhecks/kidney-disease-prediction) — Python, Flask and machine learning.
+
+More development projects and cybersecurity lab write-ups coming soon.
+
+## 🧰 Tools
+
+Git · GitHub · Linux · Kali Linux · VMware · VirtualBox · VS Code
+
+## 📫 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/sthaprabin/)
+- [GitHub](https://github.com/Phewhecks)
+- [Portfolio](https://prabin222.com.np/)
+
+---
+
+*Learn continuously. Build thoughtfully. Secure responsibly.*
