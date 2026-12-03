@@ -151,19 +151,17 @@ An HTML-based web project demonstrating website development and custom-domain in
 
 ---
 
-## 📊 GitHub Statistics
+📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Phewhecks&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=16A36A&text_color=C0C0C0" alt="GitHub statistics"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Phewhecks&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phewhecks&layout=compact&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=C0C0C0" alt="Most used languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phewhecks&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Phewhecks&bg_color=00000000&color=38BDF8&line=16A36A&point=C0C0C0&hide_border=true" alt="Contribution activity graph"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Phewhecks&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
 
 </div>
-
----
 
 ## 🎯 Currently Focused On
 
