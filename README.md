@@ -99,18 +99,18 @@ I enjoy building applications, exploring backend technologies, automating tasks,
 <tr>
 <td width="50%" valign="top">
 
-🤖 Emotion-AiCbot
+🩺 Kidney Disease Prediction
 
-An AI-powered chatbot project built with Python.
+A machine learning project focused on kidney disease prediction.
 
 ![View Project](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
 
 </td>
 <td width="50%" valign="top">
 
-🩺 Kidney Disease Prediction
+🤖 Emotion-AiCbot
 
-A machine learning project focused on kidney disease prediction.
+An AI-powered chatbot project built with Python.
 
 ![View Project](https://img.shields.io/badge/View_Project-2455D6?style=for-the-badge&logo=github)
 
